@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Felix
 
-<!--
-**Felacc/Felacc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Information and Computer systems student primarily interested in cybersecurity, software development, and all things systems.
 
-Here are some ideas to get you started:
+I enjoy learning how things work and solving problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I am working on
+The repositories currently on my profile consist of coursework, primarily labs and assignments.
+
+Currently working with:
+- C++
+- Python
+- JavaScript (React)
+- MongoDB
+
